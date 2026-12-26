@@ -2,6 +2,27 @@
 [View in Chinese](VERSION.zh.md) | [View in English](VERSION.md)
 # TabSyncer Version Introduction
 
+# Version v0.8.5
+
+Focused on a coordinated upgrade across the core workspace, saving, sign-in, and search flows, making it easier to get started and to find and organize saved pages.
+
+### Highlights
+
+- Revamped workspace with unified extension navigation and library entry, plus a pinned TabSyncer tab available even before signing in
+- Streamlined saving: set names and groups right after saving, with AI-suggested names and groups to reduce manual work
+- Improved sign-in with a product demo on the sign-in page, one-click sign-in through the installed browser extension, and guided extension setup
+- Improved search: type `ts` in the address bar to search saved pages, with bookmarks and multi-word matching included
+
+### Improvements
+
+- Semantic graph organization with clearer visualization
+- One-step copying of the MCP setup prompt when connecting an AI assistant
+- Upgraded tagging and hybrid recommendations for more relevant suggestions and related pages
+- Added a first-run welcome page and step-by-step onboarding
+- Added copyable AI location references and Markdown support in community comments
+
+---
+
 # Version v0.8.0
 
 Connect an AI assistant to organize saved links, find pages already open, and get back to your workspace with keyboard shortcuts.
